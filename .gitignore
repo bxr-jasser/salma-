@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (web dashboard)
+web-dashboard/node_modules/
+web-dashboard/dist/
+web-dashboard/.env
+
+# Build artifacts
+*.hex
+*.bin
+
